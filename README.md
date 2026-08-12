@@ -543,3 +543,5 @@ Contributions are welcome! Open an issue or submit a Pull Request.
 ## License
 
 MIT License — see [LICENSE](LICENSE).
+#   k a r i _ m a n a g e r  
+ 
